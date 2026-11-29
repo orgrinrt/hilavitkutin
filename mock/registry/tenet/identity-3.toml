@@ -417,6 +417,7 @@ ratified_by = 'op, 2026-11-16, choosing every one of the four placements put to 
 ratified_from = ["quote: mock/research/202611191345_api-placement/OP-CALL.md:13-16"]
 keywords = ["dispatch codegen", "PoolFrame", "WakeStrategy", "Executor", "HybridExecutor", "engine-only", "adaptation", "opt-in crate"]
 rejects = ["engine-only items in the api crate"]
+related = ["tenet::the_crates_are_the_api_the_engine_the_build_crate_and_the_arvo_family"]
 
 [[tenet]]
 id = "op_ruled_that_work_unit_and_the_unit_vocabulary_stay_in_the_api_crate_with_domain_crates_opt_in_above_it"

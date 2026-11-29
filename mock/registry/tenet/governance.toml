@@ -200,6 +200,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2232-2232"]
 keywords = ["no rule without a lint", "no lint without a test", "design principle", "#60", "enforcement"]
+related = ["tenet::six_lints_scan_every_line_of_every_source_file_and_block_the_commit_when_a_bare_primitive_is_written"]
 
 [[tenet]]
 id = "rules_live_in_the_mockspace_templates"
