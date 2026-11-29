@@ -139,6 +139,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1762-1766"]
 keywords = ["resource accumulation detection", "plan time", "unit metadata", "read and write the same resource", "skip convergence", "commutativity"]
+related = ["tenet::a_fiber_is_commutative_only_if_all_its_units_are_and_resource_accumulation_uses_per_thread_accumulators_merged_after"]
 
 [[tenet]]
 id = "core_assignment_is_heterogeneous_aware_with_p_cores_on_the_critical_path_and_proportionally_smaller_ranges_for_e_cores"

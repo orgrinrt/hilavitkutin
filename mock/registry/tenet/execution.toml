@@ -107,6 +107,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:83-83", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:944-948"]
 keywords = ["fiber", "co-location", "morsel windowing", "fused", "separate passes", "execution strategy", "chain"]
+related = ["tenet::the_ratio_of_fused_columns_to_the_maximum_decides_between_fuse_consider_split_and_must_split"]
 
 [[tenet]]
 id = "a_branch_is_a_side_path_attached_to_a_trunk_and_runs_as_a_chaser_in_the_trunk_s_morsel_scope"
