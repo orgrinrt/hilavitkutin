@@ -109,6 +109,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:284-286", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:308-310", "later: mock/research/202606111400_canonical-design-addendum-a1.md:165-166, platform_tiers_are_os_and_no_os_only_and_the_std_tier_is_deferred_indefinitely", "later: mock/research/202611130850_the-record-read-whole/OP-ANSWERS-0918.md:20-32, there_is_no_std_platform_tier"]
 keywords = ["no alloc", "no Vec", "no Box", "no String", "SlabColumn", "arrayvec", "stack arrays", "mmap"]
+related = ["tenet::every_crate_is_no_std_with_no_allocation_and_the_consumer_provides_the_memory_provider"]
 
 [[tenet]]
 id = "the_no_raw_primitives_lint_is_internal_and_is_not_enforced_on_consumers"

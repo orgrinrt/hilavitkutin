@@ -98,6 +98,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:899-901", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:919-922"]
 keywords = ["prefetch", "prefetch_read_data", "prfm", "prefetcht0", "Apple Silicon", "random access", "hash lookups", "removed"]
+related = ["tenet::the_day_one_assembly_microkernels_are_zeroing_paired_access_atomics_non_temporal_stores_fences_parking_and_bit_scan"]
 
 [[tenet]]
 id = "likely_and_unlikely_are_not_used_in_the_morsel_dispatch_loop"

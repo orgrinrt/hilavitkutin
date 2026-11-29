@@ -148,6 +148,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:85-85", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:745-746", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:950-950"]
 keywords = ["bridge", "fan-in", "multiple trunks", "parent trunks", "record range", "peer of fiber"]
+related = ["tenet::trunks_branches_and_bridges_are_found_within_each_phase_by_a_weighted_spanning_tree_decomposition"]
 
 [[tenet]]
 id = "a_trunk_is_a_column_disjoint_maximal_path_within_a_phase_and_trunks_share_no_write_columns"
