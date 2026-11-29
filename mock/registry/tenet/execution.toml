@@ -210,6 +210,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:88-88", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:739-740"]
 keywords = ["phase", "wide DAG section", "pipeline parallelism", "execution strategy", "waist", "partition"]
+related = ["tenet::a_waist_is_found_by_counting_live_paths_per_topological_level_and_a_local_minimum_is_a_phase_boundary"]
 
 [[tenet]]
 id = "a_core_is_a_physical_cpu_core_with_one_pool_thread_and_core_pinned_trunks"

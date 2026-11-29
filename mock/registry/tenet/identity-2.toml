@@ -311,6 +311,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: a passage shows part of it to be his and not the whole of it (mock/design_rounds/202607241915/202607241915_topic.sym-generic-interned-identity.md:6-12; mock/design_rounds/202607241915/202607241915_topic.sym-generic-interned-identity.md:34-34), so it is not ratified by default from the written history and stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["hilavitkutin-str", "hilavitkutin-sym", "identity handle", "arvo", "notko", "foundations", "dependency direction"]
+related = ["tenet::the_interned_identity_core_is_a_standalone_ecosystem_crate_and_the_interned_string_system_is_one_domain_of_it"]
 
 [[tenet]]
 id = "a_derive_that_emits_api_paths_lives_in_its_own_proc_macro_crate_and_the_extensions_macros_crate_is_not_the_sole_one"
