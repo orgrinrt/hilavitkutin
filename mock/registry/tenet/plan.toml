@@ -305,6 +305,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1139-1143"]
 keywords = ["natural barriers", "fan-in", "fiber break points", "candidate segments", "fiber segments", "grouper"]
+related = ["tenet::the_grouper_produces_max_fuse_balanced_and_max_split_configs_per_phase_and_selects_by_topology"]
 
 [[tenet]]
 id = "the_grouper_produces_max_fuse_balanced_and_max_split_configs_per_phase_and_selects_by_topology"
