@@ -449,6 +449,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["ruled: mock/research/pre_seed/202607193200_canon-amendment-a2-precedence-and-rulings.md:64-71"]
 keywords = ["GATE-2", "agent-call", "evidence-then-bless", "deviation", "bless or rebuild", "PoolFrame", "waist barrier", "spin tier"]
+related = ["tenet::gate_2_closes_with_cleanup_and_a_perf_gate_rerun_and_the_remainder_is_one_completion_arc_charted_to_the_full_canonical_design"]
 
 [[tenet]]
 id = "the_spectral_role_deviation_follows_the_same_evidence_then_bless_standard"

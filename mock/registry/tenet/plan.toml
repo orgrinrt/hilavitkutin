@@ -179,6 +179,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1089-1090"]
 keywords = ["no fan-in", "predecessors", "one fiber", "mandatory barrier", "bridge", "new fiber"]
+related = ["tenet::fan_in_barriers_are_mandatory_fiber_breaks_and_the_grouper_decides_which_segments_to_group"]
 
 [[tenet]]
 id = "an_op_that_needs_all_its_input_records_before_output_is_a_pipeline_breaker_and_a_materialisation_boundary"
