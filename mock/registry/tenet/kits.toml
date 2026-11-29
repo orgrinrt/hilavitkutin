@@ -98,6 +98,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["kit purpose", "bundle", "runner unit", "logger unit", "interner resource", "type Units", "type Owned", "registration"]
+related = ["tenet::a_kit_is_a_declarative_bundle_of_the_units_it_ships_and_the_stores_it_owns_that_the_engine_reads_at_compile_time_into_the_builder_typestate"]
 
 [[tenet]]
 id = "authoring_a_kit_is_a_type_level_statement_with_no_install_method_no_builder_chain_and_no_naming_of_the_builder"
@@ -421,6 +422,7 @@ stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["super-kit", "kit nesting", "no install body", "Concat composition", "union of projections", "bundle kits"]
 rejects = ["a kit installing another kit inside its declaration"]
+related = ["tenet::authoring_a_kit_is_a_type_level_statement_with_no_install_method_no_builder_chain_and_no_naming_of_the_builder"]
 
 [[tenet]]
 id = "replaceable_is_the_only_enforced_annotation_on_owned_types_and_it_is_opt_in_so_override_of_a_kit_s_resource_is_rejected_at_compile_time_by_default"
