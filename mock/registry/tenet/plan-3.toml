@@ -105,6 +105,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: a passage shows part of it to be his and not the whole of it (mock/design_rounds/202605101036/202605101036_topic.plan-algorithm-chain.md:90-92; mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1229-1262), so it is not ratified by default from the written history and stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["plan algorithm chain", "12 steps", "FiberShape", "shape_classification", "build_dag", "topo_sort", "RCM", "spectral", "polka-dots"]
+related = ["tenet::the_plan_chain_ships_all_twelve_steps_in_one_round_with_per_algorithm_internals_left_to_follow_up_rounds"]
 
 [[tenet]]
 id = "the_plan_is_a_flat_csr_style_tree_of_phases_trunks_and_fibers_sized_by_the_plan_dimensions"

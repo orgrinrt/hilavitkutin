@@ -113,6 +113,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["RTLD_LOCAL", "RTLD_GLOBAL", "symbol collision", "platform_load", "struct ident", "trampoline names", "private symbols"]
+related = ["tenet::the_unix_backend_loads_with_now_and_local_so_missing_symbols_surface_at_load_and_extension_symbols_stay_private_to_the_loading_scope"]
 
 [[tenet]]
 id = "init_runs_exactly_once_after_validation_and_before_any_provider_and_failure_aborts_the_load_and_drops_the_library"
