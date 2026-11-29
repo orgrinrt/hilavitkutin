@@ -438,6 +438,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Domain", "Shape", "declared not defaulted", "associated_type_defaults", "producer", "tag"]
+related = ["tenet::the_identity_handle_carries_a_three_bit_domain_tag_and_a_one_bit_domain_private_flag_so_the_string_domain_is_one_kind"]
 
 [[tenet]]
 id = "a_generator_is_built_for_an_origin_and_a_shape_with_no_origin_bits_has_one_origin_and_a_constructor_with_no_argument"

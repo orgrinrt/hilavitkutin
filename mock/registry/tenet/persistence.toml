@@ -438,6 +438,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["memory budget", "budget phase changes", "eviction granularity", "consumer provides", "hot store RAM", "game launch"]
+related = ["tenet::the_cold_store_provides_the_flush_mechanism_and_the_consumer_decides_when_to_flush"]
 
 [[tenet]]
 id = "runtime_strings_persist_as_content_hash_and_bytes_pairs_and_the_content_hash_is_file_identity_while_the_sequential_id_is_session_identity"
