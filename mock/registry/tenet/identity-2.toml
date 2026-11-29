@@ -87,6 +87,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:238-246"]
 keywords = ["relationship to hilavitkutin", "arvo-bitmask", "arvo-graph", "arvo-sparse", "arvo-spectral", "arvo-comb", "AccessMask"]
+related = ["tenet::the_engine_depends_at_run_time_on_the_api_and_the_arvo_crates"]
 
 [[tenet]]
 id = "the_analysis_algorithms_are_reusable_primitives_in_the_arvo_crates_and_not_specific_to_hilavitkutin"

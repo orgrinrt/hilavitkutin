@@ -127,6 +127,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:84-84", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:743-744", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:949-949"]
 keywords = ["branch", "side path", "trunk", "chaser", "morsel scope", "peer of fiber"]
+related = ["tenet::trunks_branches_and_bridges_are_found_within_each_phase_by_a_weighted_spanning_tree_decomposition"]
 
 [[tenet]]
 id = "a_bridge_is_a_fan_in_node_that_runs_after_its_parent_trunks_reach_the_required_record_range"
