@@ -278,6 +278,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["ProviderEntry", "ProviderId", "opaque vtable", "c_void", "Extension::provider", "trampoline", "host never dereferences"]
+related = ["tenet::a_provider_identifier_is_a_compile_time_fnv_64_hash_of_an_ascii_name_and_a_collision_is_settled_by_renaming"]
 
 [[tenet]]
 id = "a_provider_identifier_is_a_compile_time_fnv_64_hash_of_an_ascii_name_and_a_collision_is_settled_by_renaming"
@@ -354,6 +355,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["EXTENSION_DESCRIPTOR_TAG", "0x454C4948", "HILE", "DescriptorTagMismatch", "little-endian", "descriptor validation"]
+related = ["tenet::the_descriptor_is_a_c_layout_manifest_whose_leading_tag_gates_all_reads_and_whose_size_field_supports_forward_evolution"]
 
 [[tenet]]
 id = "an_extension_handle_runs_shutdown_exactly_once_on_drop_and_an_explicit_close_returns_the_shutdown_error_that_drop_must_swallow"

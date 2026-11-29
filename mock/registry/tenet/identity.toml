@@ -451,6 +451,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:181-182"]
 keywords = ["semantic aliases", "Ratio", "Factor", "Norm", "Coord", "Angle", "Count", "Average", "Deviation"]
+related = ["tenet::arvo_numerics_are_fixed_point_types_with_hot_precise_and_warm_strategy_markers"]
 
 [[tenet]]
 id = "the_bitmask_crate_holds_fixed_width_masks_bit_matrices_and_set_operations"
