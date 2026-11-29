@@ -51,6 +51,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:81-81", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:847-852"]
 keywords = ["micro-morsel", "two-level morsel", "peak_live", "L1", "inner tiling", "ECS scale", "T3 decision #98"]
+related = ["tenet::micro_morsels_end_every_64_records_and_workers_sync_by_a_spin_budget_within_a_drift_of_32_records_with_no_futex_inside_the_loop"]
 
 [[tenet]]
 id = "a_morsel_is_a_three_dimensional_l1_sized_window_into_a_fiber_s_arena"

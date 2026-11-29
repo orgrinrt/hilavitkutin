@@ -439,6 +439,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Library", "RAII close", "Library::close", "unload error", "lifetime 'lib", "use-after-close", "as_raw", "Outcome"]
+related = ["tenet::the_linking_crate_has_one_concern_open_a_shared_library_resolve_a_named_symbol_and_return_a_handle_bound_to_the_loader"]
 
 [[tenet]]
 id = "a_function_symbol_and_a_static_data_symbol_are_two_separate_handle_types_because_their_pointer_reinterpretation_rules_differ"
