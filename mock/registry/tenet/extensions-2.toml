@@ -463,6 +463,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Symbol", "StaticRef", "transmute_copy", "function pointer", "static data", "descriptor export", "separate types", "soundness"]
+related = ["tenet::the_linking_crate_has_one_concern_open_a_shared_library_resolve_a_named_symbol_and_return_a_handle_bound_to_the_loader"]
 
 [[tenet]]
 id = "the_symbol_marker_is_sealed_and_admits_c_function_pointers_of_arity_zero_through_eight"

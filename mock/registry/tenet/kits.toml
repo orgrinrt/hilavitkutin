@@ -121,6 +121,7 @@ stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["type-level kit", "no install method", "Concat", "K::Units", "K::Owned", "add_kit", "accumulators", "builder"]
 rejects = ["an install method", "composing builder method chains", "naming SchedulerBuilder"]
+related = ["tenet::a_kit_is_a_declarative_bundle_of_the_units_it_ships_and_the_stores_it_owns_that_the_engine_reads_at_compile_time_into_the_builder_typestate"]
 
 [[tenet]]
 id = "the_kit_crate_is_separate_so_the_kit_shape_lives_below_the_engine_and_above_the_api_and_ctx_layer_and_recurring_kit_helpers_ship_in_it"
