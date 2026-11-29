@@ -81,6 +81,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2397-2404"]
 keywords = ["column", "schema", "IR", "consumer-side", "typed slot", "registration layer", "R1"]
+related = ["tenet::columnar_storage_maps_to_schema_as_traits"]
 
 [[tenet]]
 id = "column_type_registration_is_static"
@@ -413,6 +414,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:517-519"]
 keywords = ["monomorphised function", "type identity", "no TypeId", "no std::any", "AccessMask", "plan phase"]
+related = ["tenet::llvm_auto_vectorisation_through_no_dyn_monomorphisation_is_the_vectorisation_contract"]
 
 [[tenet]]
 id = "column_marker_types_are_zero_sized_and_erased_to_plain_indices_before_execution_begins"
