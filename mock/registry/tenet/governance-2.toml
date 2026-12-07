@@ -464,6 +464,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["mockspace dev", "bench framework", "PR #269", "PR #270", "timed!", "PR #271", "subprocess validation", "transactional results"]
+related = ["tenet::as_of_2026_07_19_replace_resource_ships_with_a_plan_dirty_bit_keyed_by_the_store_position_witness_and_both_run_paths_enter_the_plan_band"]
 
 [[tenet]]
 id = "the_seed_is_the_flat_self_contained_expression_of_the_effective_engine_canon_as_of_2026_07_19"

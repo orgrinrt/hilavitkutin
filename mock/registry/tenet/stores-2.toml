@@ -104,6 +104,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2178-2181"]
 keywords = ["resource initialization", "resource", "resource_default", "Default", "initial value", "builder"]
+related = ["tenet::the_scheduler_run_is_parameterless_and_its_configuration_is_consumer_supplied_through_the_builder_with_trivial_defaults"]
 
 [[tenet]]
 id = "resource_data_sits_behind_pointer_indirection_to_external_slab_storage_and_never_inline_in_the_context"
@@ -171,6 +172,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2351-2357"]
 keywords = ["ColumnHandle", "result extraction", "column accessor", "resource collections", "Seq", "Map", "arena", "storage layout"]
+related = ["tenet::swap_writes_element_bytes_into_the_member_s_existing_collection_column_region_and_then_updates_the_length"]
 
 [[tenet]]
 id = "an_accumulator_is_a_column_written_by_append_and_a_fourth_store_marker"
