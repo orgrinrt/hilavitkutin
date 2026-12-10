@@ -69,6 +69,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["PassEnd", "drain protocol", "PersistenceProvider::commit", "accumulator columns", "phase barrier", "Release-Acquire", "Topic 3 S7", "commit boundary"]
+related = ["tenet::a_resource_snapshot_is_a_read_only_view_captured_at_a_phase_barrier_and_it_cannot_outlive_the_phase"]
 
 [[tenet]]
 id = "substrate_consumers_ship_their_own_persistence_provider_implementations_and_the_crate_ships_no_engine_side_glue"

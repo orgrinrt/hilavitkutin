@@ -341,6 +341,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:250-251"]
 keywords = ["boolean columns", "UFixed<1,0>", "BitPacked", "8x density", "one bit"]
+related = ["tenet::column_layout_is_chosen_from_scheduling_hints_per_column_among_byte_aligned_natural_and_bit_packed"]
 
 [[tenet]]
 id = "stores_are_identified_by_dense_indices_assigned_at_plan_time"

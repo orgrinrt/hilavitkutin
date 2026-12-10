@@ -139,6 +139,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["rkyv", "Archive", "serialisation boundary", "MemoryProvider", "no alloc", "file-backed round", "skeleton"]
+related = ["tenet::a_backup_is_a_copy_of_the_data_directory_because_every_file_is_an_archive_written_completely"]
 
 [[tenet]]
 id = "plain_column_value_types_archive_as_themselves_at_zero_overhead"
