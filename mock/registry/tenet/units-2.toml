@@ -163,6 +163,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding-elsewhere: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:844-845"]
 keywords = ["per-morsel dispatch", "per-record dispatch", "Morsel<T>", "AccessSet shape", "column-shaped", "resource-only", "inferred"]
+related = ["tenet::a_unit_is_dispatched_by_morsel_or_by_scalar_depending_on_whether_its_access_set_holds_a_column"]
 
 [[tenet]]
 id = "the_scheduling_hint_stays_sealed_and_gains_one_additive_arm_a_four_tuple_with_an_open_extension_marker"

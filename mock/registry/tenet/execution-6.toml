@@ -168,6 +168,7 @@ stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["run_fused", "RecordOp", "accumulator append", "silently dropped", "reset_accumulators", "fused chain", "ticket 0fb716c5a463", "H25"]
 rejects = ["appends cannot reach the fused entry"]
+related = ["tenet::an_append_past_an_accumulator_s_reserved_capacity_is_a_contract_violation_that_asserts_and_never_drops_silently"]
 
 [[tenet]]
 id = "dispatch_code_generation_is_a_sealed_trait_over_the_run_configuration_with_one_shipped_implementation_and_further_passes_as_further_sealed_implementations"

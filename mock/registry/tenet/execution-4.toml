@@ -44,6 +44,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["PlanCache", "steal_fallback", "todo", "partial", "inert", "state assessment", "2026-06-11"]
+related = ["tenet::each_core_walks_a_phase_fiber_by_fiber_and_windows_the_records_by_that_fiber_s_morsel_size"]
 
 [[tenet]]
 id = "the_consolidation_spec_never_special_cases_single_core_as_a_code_path"
