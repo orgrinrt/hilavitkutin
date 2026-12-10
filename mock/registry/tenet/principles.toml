@@ -467,6 +467,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2240-2248"]
 keywords = ["enforcement lints", "no-raw-primitives", "no-dyn", "no-std-any", "arvo-types-only", "no-unwrap", "no-toml-value", "no-ui-below-cli", "sdk-traits-only"]
+related = ["tenet::the_no_raw_primitives_lint_is_internal_and_is_not_enforced_on_consumers"]
 
 [[tenet]]
 id = "four_nightly_features_are_always_on_four_are_used_where_useful_and_three_are_tracked"

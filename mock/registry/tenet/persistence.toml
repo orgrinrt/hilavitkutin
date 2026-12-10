@@ -219,6 +219,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Str", "content hash", "FNV", "ContentHash", "Bits<64, Hot>", "64-bit FNV-1a", "session-specific handle", "evict inject", "intern"]
+related = ["tenet::runtime_strings_persist_as_content_hash_and_bytes_pairs_and_the_content_hash_is_file_identity_while_the_sequential_id_is_session_identity"]
 
 [[tenet]]
 id = "a_value_that_crosses_the_archive_boundary_on_disk_is_specified_by_its_byte_layout_and_not_by_its_runtime_type"

@@ -171,7 +171,7 @@ origin = "stated"
 standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:662-662", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:667-667"]
-keywords = ["for_each_row", "utility", "optional", "common pattern", "inner loop"]
+keywords = ["for_each_row", "utility", "optional", "common pattern", "inner loop", "for each record", "per-record helper", "iterate records", "record loop"]
 
 [[tenet]]
 id = "process_batch_is_the_single_entry_point"
