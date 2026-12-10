@@ -323,6 +323,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["async loading", "telemetry", "signature verification", "BACKLOG", "unload ref-counting", "additional platforms", "v1 contract", "follow-up rounds"]
+related = ["tenet::extensions_are_full_trust_native_code_in_the_first_version_with_no_sandbox_no_metering_and_no_remote_fetch"]
 
 [[tenet]]
 id = "a_declarative_app_macro_folding_the_builder_calls_is_parked_and_likely_never_because_the_raw_builder_is_ergonomic_enough_at_ten_registrations"

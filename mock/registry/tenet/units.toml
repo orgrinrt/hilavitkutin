@@ -222,6 +222,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:673-673"]
 keywords = ["scheduler builder", "explicit builder API", "registration", "work units"]
+related = ["tenet::the_builder_carries_the_registered_units_and_one_unified_stores_list_and_not_four_slots_for_units_resources_columns_and_providers"]
 
 [[tenet]]
 id = "read_and_write_declarations_are_the_dependency_injection"

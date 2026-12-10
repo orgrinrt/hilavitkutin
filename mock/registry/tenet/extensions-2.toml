@@ -289,6 +289,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: a passage shows part of it to be his and not the whole of it (mock/design_rounds/202604240615/202604240615_topic.hilavitkutin-extensions-host.md:192-207; mock/crates/hilavitkutin-extensions/DESIGN.md.tmpl:154-156), so it is not ratified by default from the written history and stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["hilavitkutin-extensions-macros", "export_extension", "companion crate", "hand-written descriptor", "boilerplate", "default path"]
+related = ["tenet::an_extension_author_supplies_metadata_and_optional_init_and_shutdown_and_provider_export_through_four_traits"]
 
 [[tenet]]
 id = "the_extensions_crate_defines_no_domain_contracts_and_walks_no_directories_parses_no_manifests_and_computes_no_load_order"

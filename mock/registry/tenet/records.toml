@@ -233,6 +233,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["DF4", "archetype", "component set", "separate schedules", "batching", "data granularity", "single run", "record count"]
+related = ["tenet::a_micro_morsel_is_an_inner_tiling_that_is_single_level_by_default_and_activates_at_ecs_scale"]
 
 [[tenet]]
 id = "record_counts_are_known_when_loaders_complete_and_cascade_downstream"
