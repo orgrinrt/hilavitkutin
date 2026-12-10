@@ -72,6 +72,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: a passage shows part of it to be his and not the whole of it (mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:639-660), so it is not ratified by default from the written history and stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["execute", "Context", "Ctx", "access set", "nothing else", "WorkUnit", "signature"]
+related = ["tenet::the_context_of_a_unit_is_a_generic_associated_type_over_a_frame_lifetime_the_scheduler_owns"]
 
 [[tenet]]
 id = "inside_a_fiber_a_unit_is_a_pure_function_from_column_values_to_column_values"

@@ -112,6 +112,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2060-2063"]
 keywords = ["frame time prediction", "EMA", "frame budgeting", "progress bars", "SchedulerMetrics", "T3 #65"]
+related = ["tenet::the_default_adapt_unit_observes_the_end_of_the_schedule_and_writes_the_predicted_wait_for_the_next_frame_and_consumers_may_ship_their_own"]
 
 [[tenet]]
 id = "cadence_is_the_consumer_layer_and_the_engine_provides_the_measurements_while_the_consumer_decides_policy"

@@ -373,6 +373,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Extension", "Extension::close", "Drop", "shutdown once", "Library", "Outcome", "host-opaque pointer", "ExtensionHost::load"]
+related = ["tenet::loading_one_extension_is_one_sequence_from_open_to_init_and_the_result_is_an_extension_wrapping_the_composed_state"]
 
 [[tenet]]
 id = "each_load_is_classified_required_or_optional_and_the_default_policy_aborts_on_required_failure_and_continues_on_optional_failure"
@@ -480,6 +481,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["ExtensionMeta", "InitHandler", "ShutdownHandler", "ProviderExport", "VTABLE_PTR", "REQUIRED_HOST_PROVIDERS", "export_extension", "extension author"]
+related = ["tenet::the_extensions_crate_owns_the_descriptor_shape_pull_based_discovery_the_lifecycle_provider_dispatch_requirement_classes_and_the_failure_policy"]
 
 [[tenet]]
 id = "ffi_wire_descriptor_fields_use_an_arvo_newtype_where_one_is_wire_identical_and_otherwise_a_bare_primitive_by_deliberate_choice"
