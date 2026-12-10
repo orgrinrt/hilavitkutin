@@ -194,7 +194,7 @@ origin = "stated"
 standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1092-1093"]
-keywords = ["pipeline breaker", "materialization boundary", "all input records", "fiber grouping", "feasibility check"]
+keywords = ["pipeline breaker", "materialization boundary", "all input records", "fiber grouping", "feasibility check", "blocking operator", "sort", "aggregate", "full materialisation", "fusion stops"]
 
 [[tenet]]
 id = "the_fiber_grouper_classifies_each_column_statically_as_internal_input_output_or_both"

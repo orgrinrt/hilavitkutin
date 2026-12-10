@@ -148,6 +148,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:254-257"]
 keywords = ["arvo build.rs", "CARGO_CFG_TARGET_FEATURE", "arvo_fast_math", "FastMath", "hardware detection", "cfg"]
+related = ["tenet::arvo_implementations_select_their_backend_by_target_feature_and_a_peephole_pass_fires_on_fast_floats"]
 
 [[tenet]]
 id = "arvo_implementations_select_their_backend_by_target_feature_and_a_peephole_pass_fires_on_fast_floats"
