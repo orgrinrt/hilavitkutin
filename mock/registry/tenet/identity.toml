@@ -396,6 +396,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:173-176"]
 keywords = ["UFixed", "IFixed", "fixed-point", "Hot", "Precise", "Warm", "strategy markers", "repr(transparent)"]
+related = ["tenet::weights_in_the_arvo_crates_and_data_facing_structs_use_arvo_fixed_point_newtypes_and_not_raw_integers"]
 
 [[tenet]]
 id = "arvo_float_wrappers_are_a_fast_math_float_and_a_strict_ieee_float"
@@ -413,6 +414,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:177-178"]
 keywords = ["FastFloat", "StrictFloat", "IEEE 754", "fast-math", "LLVM intrinsics", "float wrappers"]
+related = ["tenet::arvo_implementations_select_their_backend_by_target_feature_and_a_peephole_pass_fires_on_fast_floats"]
 
 [[tenet]]
 id = "numeric_capabilities_are_small_composable_traits_and_there_is_no_monolithic_numeric_trait"

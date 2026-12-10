@@ -194,6 +194,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: a reference from ikiuni and no part of the record of hilavitkutin, so the written history of hilavitkutin was not asked about it (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["ikiuni", "bevy", "bevy_ecs", "hilavitkutin stack", "not ready", "user call", "reference"]
+related = ["tenet::in_ikiuni_bevy_is_one_engine_behind_a_contract_that_a_later_hilavitkutin_engine_can_satisfy"]
 
 [[tenet]]
 id = "in_ikiuni_bevy_is_one_engine_behind_a_contract_that_a_later_hilavitkutin_engine_can_satisfy"
