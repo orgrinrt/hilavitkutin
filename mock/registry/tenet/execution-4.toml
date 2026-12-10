@@ -26,6 +26,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["truth-of-impl", "devirt dispatch", "const-eval grouping", "RunTrunkDispatch", "waist barriers", "PlanHandle", "E4 meta pipeline", "state assessment"]
+related = ["tenet::addendum_a1_reconciles_canon_with_the_shipped_engine_and_registers_the_amendment_chain_in_one_place"]
 
 [[tenet]]
 id = "as_of_2026_06_11_the_plan_cache_is_never_populated_and_the_steal_fallback_is_a_todo"
