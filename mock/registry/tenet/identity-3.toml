@@ -400,6 +400,7 @@ ratified_by = 'op, 2026-11-16, choosing every one of the four placements put to 
 ratified_from = ["quote: mock/research/202611191345_api-placement/OP-CALL.md:12-16"]
 keywords = ["capability", "sink", "codec", "notko", "Push", "BulkPush", "duplicate"]
 rejects = ["a second sink surface beside notko's"]
+related = ["tenet::the_api_crate_carries_the_unit_vocabulary_the_store_types_the_context_and_the_platform_contracts_and_nothing_only_the_engine_reads"]
 
 [[tenet]]
 id = "op_ruled_that_the_dispatch_codegen_surface_and_the_runtime_data_plane_live_in_the_engine_and_adaptation_is_a_candidate_opt_in_crate"

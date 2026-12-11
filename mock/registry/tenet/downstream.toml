@@ -21,6 +21,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1964-1970"]
 keywords = ["per-project defaults", "polka-dots", "saalis", "loimu", "sequential", "adaptive", "phased", "record count"]
+related = ["tenet::polka_and_saalis_use_the_full_pipeline_and_loimu_uses_only_the_scheduler_abstractions"]
 
 [[tenet]]
 id = "polka_and_saalis_use_the_full_pipeline_and_loimu_uses_only_the_scheduler_abstractions"
