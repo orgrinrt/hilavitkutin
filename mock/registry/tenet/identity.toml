@@ -233,6 +233,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:329-333"]
 keywords = ["four-part build model", "RUSTC_WORKSPACE_WRAPPER", "no cargo features", "compile_error!", "target_feature", "cfg emission"]
+related = ["tenet::arvo_detects_hardware_in_its_own_build_script_and_takes_only_the_fast_math_cfg_from_the_build_crate"]
 
 [[tenet]]
 id = "build_behaviour_is_set_through_pragmas_enabled_per_profile_by_a_builder"

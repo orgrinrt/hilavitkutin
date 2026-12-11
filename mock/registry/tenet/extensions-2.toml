@@ -166,6 +166,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["shutdown_fn", "shutdown once", "host-opaque pointer", "host_ctx", "per-extension", "arbitrary-time linking", "no shared context"]
+related = ["tenet::an_extension_handle_runs_shutdown_exactly_once_on_drop_and_an_explicit_close_returns_the_shutdown_error_that_drop_must_swallow"]
 
 [[tenet]]
 id = "the_extension_stack_layers_strictly_downward_from_the_consumer_contract_crate_to_the_os_loader_and_the_engine_does_not_depend_on_it"

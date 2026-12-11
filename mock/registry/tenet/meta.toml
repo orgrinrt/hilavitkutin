@@ -135,6 +135,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1985-1991"]
 keywords = ["cadence", "SchedulerMetrics", "On<meta::ScheduleEnd>", "consumer policy", "measurement data", "T5 Q5"]
+related = ["tenet::a_consumer_reads_a_per_axis_metrics_resource_through_a_context_bound_named_by_the_resource_type_and_the_provider_suffix_stays_on_the_registration_side"]
 
 [[tenet]]
 id = "the_scheduler_writes_the_previous_pass_s_metrics_at_the_start_of_each_pass"
