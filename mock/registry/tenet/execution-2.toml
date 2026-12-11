@@ -463,6 +463,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1596-1613"]
 keywords = ["compiled per-core dispatch", "per-core program", "record range", "morsel boundaries", "phase sync points", "monomorphised", "head and tail"]
+related = ["tenet::the_cons_list_walk_single_core_dispatch_core_is_special_casing_and_the_unified_per_core_program_is_the_only_dispatch_shape"]
 
 [[tenet]]
 id = "at_run_time_the_engine_spawns_threads_that_run_their_compiled_programs_with_no_scheduler_loop_or_work_queues"

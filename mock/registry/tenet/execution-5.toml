@@ -203,6 +203,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["phase barrier", "release fence", "acquire fence", "Relaxed", "cross-thread visibility", "AdaptWu"]
+related = ["tenet::progress_counters_are_stack_atomics_with_a_release_store_by_the_producer_and_an_acquire_load_by_the_consumer"]
 
 [[tenet]]
 id = "every_cross_thread_atomic_of_the_design_stands_in_one_table_with_its_ordering_on_each_side"
