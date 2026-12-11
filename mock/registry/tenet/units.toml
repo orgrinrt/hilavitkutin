@@ -207,6 +207,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:671-672"]
 keywords = ["registration", "#[register]", "inventory", "Named", "macros", "consumers", "manually implementable"]
+related = ["tenet::the_engine_has_no_register_macro_and_consumers_register_their_units_their_own_way_with_the_declarations_as_injection"]
 
 [[tenet]]
 id = "the_scheduler_accepts_units_through_an_explicit_builder_api"

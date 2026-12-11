@@ -162,6 +162,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:401-401"]
 keywords = ["sequential access", "prefetcher-optimal", "columnar storage", "access pattern"]
+related = ["tenet::explicit_prefetch_is_removed_from_the_day_one_microkernels_because_it_hurts_sequential_scans_on_apple_silicon"]
 
 [[tenet]]
 id = "column_layout_is_chosen_from_scheduling_hints_per_column_among_byte_aligned_natural_and_bit_packed"
@@ -182,6 +183,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:402-404", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:764-764"]
 keywords = ["column layout", "ByteAligned", "Natural", "BitPacked", "scheduling hints", "stride", "T5 Q10"]
+related = ["tenet::a_unit_declares_only_its_reads_writes_and_hints_and_everything_else_is_derived"]
 
 [[tenet]]
 id = "the_fiber_s_columns_are_one_neighbourhood_with_one_base_register_and_internal_columns_stay_in_registers"

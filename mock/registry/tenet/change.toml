@@ -109,6 +109,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:615-619"]
 keywords = ["partial write", "buffer", "write on return", "completion", "atomicity", "downstream"]
+related = ["tenet::in_the_frame_view_sketch_a_step_kernel_reads_the_committed_frame_through_a_view_and_writes_through_staged_handles"]
 
 [[tenet]]
 id = "generation_counter_activity_classifies_morsels_by_temperature"
