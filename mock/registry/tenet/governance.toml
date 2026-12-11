@@ -426,6 +426,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["amendment chain", "registry", "unified-engine amendment", "A2-2", "rechart", "date order"]
+related = ["tenet::the_registry_chain_after_a2_is_the_dated_amendments_with_the_standalone_outside_it"]
 
 [[tenet]]
 id = "the_gate_2_agent_call_deviations_are_blessed_or_rebuilt_only_on_evidence_put_to_the_maintainer"

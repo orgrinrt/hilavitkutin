@@ -253,6 +253,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:335-339"]
 keywords = ["pragma", "builder API", "LoopOptimization", "Polly", "FastMath", "ExpandedLto", "Bolt", "Pgo", "profile"]
+related = ["tenet::there_are_five_build_profiles_dev_dev_opt_release_profiling_and_ci"]
 
 [[tenet]]
 id = "a_pragma_declares_the_pragmas_it_requires_through_the_pragma_trait"
@@ -341,6 +342,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:354-354"]
 keywords = ["BOLT", "ELF", "Mach-O", "machine-function-split", "macOS", "Linux"]
+related = ["tenet::one_shared_benchmark_run_produces_both_pgo_and_bolt_profiles_through_an_automatic_pipeline"]
 
 [[tenet]]
 id = "optimisation_proceeds_through_five_tiers_from_stock_to_profile_guided_bolt"

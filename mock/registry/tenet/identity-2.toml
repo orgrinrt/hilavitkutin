@@ -260,6 +260,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["hilavitkutin-ctx", "context framework", "provider-gated", "ecosystem", "standalone"]
+related = ["tenet::the_ecosystem_crates_are_standalone_and_consumers_opt_into_them"]
 
 [[tenet]]
 id = "the_interned_identity_core_is_a_standalone_ecosystem_crate_and_the_interned_string_system_is_one_domain_of_it"
