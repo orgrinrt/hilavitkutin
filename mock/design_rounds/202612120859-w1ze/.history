@@ -1,0 +1,50 @@
+606d374a chore: lock src changelist 202612120859-w1ze
+4aaeed40 docs: record that the kit round changes no source
+6afa13bd chore: lock doc changelist 202612120859-w1ze
+bac404f0 docs: name the router in the kit crate's design
+57af9f47 docs: open a round for the kit crate's router
+404fbe2e chore: link four tenets to their related rows
+42c66854 chore: link four tenets to their related rows
+04dec194 chore: dream canon pass
+7c220526 chore: update serde_json in the lock
+fd263a02 chore: update serde_json in the lock
+fee63878 chore: update serde_json in the lock
+bb31d7f9 chore: take `search` in place of the folded tools, rewrite references
+d8b1b7a3 chore: take `search` in place of the folded tools, rewrite references
+c5f6db28 chore: pin mockspace back to `dev`
+adee8b83 chore: take `search` in place of the folded tools, rewrite references
+447bc48c chore: prepare hilavitkutin for the v2 migration
+b86a51dc chore: prepare hilavitkutin for the v2 migration
+f88d4fe5 docs: record how hilavitkutin stands before the v2 migration
+45d83ef4 docs: land seat 01's reply on load-time units
+0d178478 bench: land the linux records of 17 november
+4b19497b bench: land the m1 records of 16 november 1929
+822d31e5 bench: land the m1 records of 16 november 1220
+7c56532d chore: regenerate generated files after merge
+a6e5c445 bench: land the m1 records of 16 november 0720
+d045a4d8 docs: land the reports home record from work/reports-home
+3ad66b80 docs: place the registry read in the lint-rules skill by lint kind
+f0b009e8 chore: follow mockspace dev from the two tool crates
+84176b03 chore: commit refused bench results to be diffed, and ported to the new bench result format and placing and all that
+abb6c8f5 docs: land the per-record marks sketch and its blind reads
+d951d66c feat: test the default builds and ungate the interner bridge
+ba49953e feat: put the linking error code on arvo numeral
+ad6da29e bench: record the 97 crate point of build static
+e2c77abe docs: move the accumulator grouped findings to the job's path
+ad5525f1 fix: let the frozen lints scope themselves
+2bb9ae2f docs: plan the port of hilavitkutin onto current arvo
+9918113f feat: add the host path import and dump for columns
+d23843fd feat: make build pragmas types and carry linker, backend and edge form
+56a4ba4f fix: make the default string interner deduplicate
+a6e8cb46 bench: price the accumulator grouped by the data
+60512f10 fix: label the crate layers by dependency depth
+b8920f95 research: read the canon on the api revision, placement and pieces
+18b55d72 fix: name notko's product with its carrier as a parameter
+67e63ca4 feat: set a consumer's workspace up from one line with script!
+3177527a docs: land the two stranded sketch records
+739b02e6 docs: land the unit-names-its-lists-only sketch and report
+252c5190 refactor: move the engine-only items out of the api crate
+8fc0447d bench: record 42 results from macos-aarch64-apple-m1
+ec817be5 bench: record 41 results from macos-aarch64-apple-m1
+07a9e9a3 bench: add the build and link bench with its first default cells
+218800b7 bench: record 31 results from macos-aarch64-apple-m1
