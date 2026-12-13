@@ -353,6 +353,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1923-1932"]
 keywords = ["per-phase config", "MAX_FUSE", "BALANCED", "MAX_SPLIT", "mega-trunk", "head+tail convergence", "independent evaluation"]
+related = ["tenet::the_pipeline_shape_chooses_adaptive_sequential_or_phased_and_deep_pipelines_never_significantly_benefit_from_threading"]
 
 [[tenet]]
 id = "the_strategy_is_selected_at_plan_time_from_estimated_compute_weights_and_a_wrong_pick_costs_about_ten_to_twenty_percent"
