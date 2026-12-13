@@ -71,6 +71,7 @@ stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["platform coverage", "macOS aarch64", "Linux x86_64", "Windows x86_64", "wasm32", "out of scope", "separate transport", "v1"]
 rejects = ["wasm32"]
+related = ["tenet::only_c_abi_cdylib_extensions_are_loadable_and_the_rust_dylib_crate_type_is_not_supported"]
 
 [[tenet]]
 id = "any_library_can_be_loaded_invoked_and_dropped_at_any_time_independent_of_other_libraries_and_the_loader_enforces_it_by_construction"

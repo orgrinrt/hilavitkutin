@@ -357,6 +357,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["FiberShape", "run_fiber", "WuTuple", "SHAPE_ID", "monomorphisation", "sealed trait", "dispatch_static", "unique shapes"]
+related = ["tenet::dispatch_code_generation_is_a_sealed_trait_with_one_shipped_implementation_and_three_dispatch_approaches"]
 
 [[tenet]]
 id = "the_adapt_configuration_is_nine_independent_axes_with_per_axis_sampling_cadence_and_const_presets"
