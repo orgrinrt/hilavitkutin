@@ -157,6 +157,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["ruled: mock/research/202606111400_canonical-design-addendum-a1.md:4-4", "ruled: mock/research/202606111400_canonical-design-addendum-a1.md:47-47", "ruled: mock/research/202606111400_canonical-design-addendum-a1.md:72-77"]
 keywords = ["GATE-2", "completion arc", "chart-the-path", "roadmap", "perf gate", "E5", "E6", "E8", "A1-3"]
+related = ["tenet::deviation_two_core_ownership_mask_evidence_leaves_the_bless_standing_with_the_build_script_codegen_escalation_armed"]
 
 [[tenet]]
 id = "the_completion_arc_charts_micro_morsels_branch_dispatch_shape_shared_read_strategy_bitpacking_and_microkernels"

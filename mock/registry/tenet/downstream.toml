@@ -112,6 +112,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["downstream consumers", "signal frameworks", "DAG frameworks", "language runtimes", "pipeline-shaped workloads", "register units", "plan dispatch adapt loop"]
+related = ["tenet::the_engine_has_no_register_macro_and_consumers_register_their_units_their_own_way_with_the_declarations_as_injection"]
 
 [[tenet]]
 id = "loimu_is_an_old_reference_that_hilavitkutin_primarily_replaces"

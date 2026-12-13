@@ -211,6 +211,7 @@ stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Required", "requirements_doc", "set difference", "coherence wall", "NotIn", "audit M6", "required external resources", "rustdoc"]
 rejects = ["Required as an associated type derivable from Units::AccessSet \\ Owned"]
+related = ["tenet::compile_time_detection_of_a_duplicate_marker_registration_cannot_be_encoded_under_the_workspace_constraints_and_the_first_wins_fallback_promise_is_unsubstantiated"]
 
 [[tenet]]
 id = "a_kit_may_own_no_state_or_no_units_and_a_kit_only_declares_that_a_store_exists_while_the_value_is_supplied_at_the_app_call_site"

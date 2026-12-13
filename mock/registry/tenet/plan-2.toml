@@ -92,6 +92,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1357-1365"]
 keywords = ["Dulmage-Mendelsohn", "horizontal components", "vertical components", "square components", "dead-end units", "arvo-sparse"]
+related = ["tenet::block_diagonal_components_of_the_unit_column_graph_should_align_with_the_phases_from_waist_detection"]
 
 [[tenet]]
 id = "spectral_bisection_forms_trunks_by_cutting_the_fibers_graph_where_the_shared_data_volume_is_smallest"
