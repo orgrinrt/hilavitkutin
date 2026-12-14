@@ -107,6 +107,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: a passage shows part of it to be his and not the whole of it (mock/design_rounds/202604240615/202604240615_topic.hilavitkutin-extensions-host.md:192-207), so it is not ratified by default from the written history and stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["hilavitkutin-extensions-macros", "export_extension", "repr(C) descriptor", "capability trampolines", "proc-macro", "exported symbol"]
+related = ["tenet::the_macro_crate_is_a_companion_and_the_default_path_for_extension_authors_though_the_descriptor_could_be_written_by_hand"]
 
 [[tenet]]
 id = "the_linking_crate_is_the_cross_platform_dynamic_library_loading_primitive_with_pull_based_symbol_resolution"
@@ -424,6 +425,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["FailurePolicyFn", "ShutdownObserverFn", "fn pointer", "no dyn", "no heap", "no closures", "with_policy", "with_shutdown_observer", "static state"]
+related = ["tenet::all_dispatch_goes_through_monomorphised_trait_bounds_because_dyn_forces_late_binding_heap_and_unstable_vtable_layouts"]
 
 [[tenet]]
 id = "the_shutdown_observer_is_a_hook_separate_from_the_failure_policy_because_drop_has_no_caller_to_report_errors_to"

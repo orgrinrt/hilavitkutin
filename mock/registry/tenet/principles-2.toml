@@ -89,6 +89,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["ruled: mock/research/202606111400_canonical-design-addendum-a1.md:47-47", "ruled: mock/research/202606111400_canonical-design-addendum-a1.md:93-100"]
 keywords = ["dead weight", "topo_order", "PlanCache", "CoreProgram", "RecommendedOrder", "AdaptMode", "no-legacy-shims", "A1-4"]
+related = ["tenet::code_superseded_by_a_later_design_decision_is_deleted_with_its_test_and_doc_paragraph_and_a_remaining_reference_is_no_reason_to_keep_it"]
 
 [[tenet]]
 id = "the_perf_gate_uses_per_arm_calibrated_bars_over_a_persistent_pool_std_baseline_and_stays_blocking"
