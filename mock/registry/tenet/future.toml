@@ -65,6 +65,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:196-196", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:203-203"]
 keywords = ["SpMV", "sparse matrix-vector multiply", "deferred", "arvo-sparse"]
+related = ["tenet::the_sparse_crate_holds_csr_the_access_matrix_reordering_and_decomposition_algorithms"]
 
 [[tenet]]
 id = "the_detailed_design_of_each_arvo_crate_is_deferred_to_its_own_design_round"

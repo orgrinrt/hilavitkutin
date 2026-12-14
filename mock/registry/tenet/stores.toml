@@ -325,6 +325,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:478-478", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:501-501"]
 keywords = ["Column<T>", "In<IR>", "As<T>", "R1", "consumer-side", "no IR parameter", "ColumnValue"]
+related = ["tenet::a_column_value_is_the_storage_type_itself_and_there_is_no_pack_or_unpack"]
 
 [[tenet]]
 id = "boolean_columns_are_one_bit_values_with_eight_times_the_density_in_the_bit_packed_layout"
