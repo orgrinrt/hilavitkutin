@@ -450,6 +450,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["ruled: mock/research/pre_seed/202607193200_canon-amendment-a2-precedence-and-rulings.md:64-71"]
 keywords = ["GATE-2", "agent-call", "evidence-then-bless", "deviation", "bless or rebuild", "PoolFrame", "waist barrier", "spin tier"]
+cites = ["the_evidence_then_bless_standard_is_part_of_canon_and_governs_every_recorded_deviation_of_a_shipped_mechanism"]
 
 [[tenet]]
 id = "the_spectral_role_deviation_follows_the_same_evidence_then_bless_standard"

@@ -190,7 +190,7 @@ origin = "stated"
 standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:662-662", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:668-668"]
-keywords = ["process_batch", "single entry point", "T3 decision #82", "inner loop contract"]
+keywords = ["process_batch", "single entry point", "T3 decision #82", "inner loop contract", "run", "run a frame", "entry point", "how to run the engine"]
 
 [[tenet]]
 id = "a_unit_is_manually_implementable_and_hilavitkutin_itself_provides_no_registration_attribute"
