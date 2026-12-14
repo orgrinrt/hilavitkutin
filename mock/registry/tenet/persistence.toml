@@ -466,6 +466,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["string table persistence", "runtime.rkyv", "content hash", "sequential ID", "const table", "linker section", "StringTable"]
+related = ["tenet::an_interned_string_handle_is_session_specific_so_it_is_stored_on_disk_as_its_content_hash"]
 
 [[tenet]]
 id = "the_manifest_is_a_table_directory_of_table_metadata_archived_like_everything_else_and_the_consumer_extends_it_with_its_own_metadata"
@@ -509,3 +510,4 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Manifest", "TableMeta", "SchemaVersion", "ColumnCount", "BufferOffset", "BufferLen", "BitWidth", "name_hash", "schema versions", "migration state"]
+related = ["tenet::the_cold_store_keeps_a_manifest_a_table_file_per_table_and_a_runtime_string_file_in_one_data_directory_per_consumer_and_the_consumer_adds_its_own_files"]
