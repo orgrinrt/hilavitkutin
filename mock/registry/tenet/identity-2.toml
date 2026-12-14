@@ -191,6 +191,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding-elsewhere: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1181-1189", "founding-elsewhere: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:778-779", "founding-elsewhere: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1596-1599"]
 keywords = ["morsel-driven", "pipeline engine", "WorkUnit", "access set", "phases trunks fibers", "dispatch programs", "thread pool", "no_std"]
+related = ["tenet::the_engine_owns_dag_scheduling_dispatch_morsels_stages_stealing_and_progress_and_not_storage_schema_queries_ui_or_io"]
 
 [[tenet]]
 id = "the_api_crate_carries_the_consumer_facing_types_and_traits_and_the_platform_contracts"

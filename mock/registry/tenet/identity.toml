@@ -129,6 +129,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:247-248"]
 keywords = ["column data types", "arvo", "dependency structure", "read/write", "orthogonality", "what is in the columns"]
+related = ["tenet::the_engine_owns_dag_scheduling_dispatch_morsels_stages_stealing_and_progress_and_not_storage_schema_queries_ui_or_io"]
 
 [[tenet]]
 id = "arvo_detects_hardware_in_its_own_build_script_and_takes_only_the_fast_math_cfg_from_the_build_crate"
