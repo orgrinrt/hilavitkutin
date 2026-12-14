@@ -378,3 +378,4 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["re-walk cost", "direct per-fiber entry", "per-fiber windowing", "fiber_mask", "run_one_trunk_windowed", "A2b", "carrier walk"]
+related = ["tenet::per_fiber_windows_on_the_parallel_path_come_from_a_fiber_outer_morsel_inner_loop_driven_by_the_plan_s_fiber_descriptors_and_no_per_unit_fiber_lookup_is_kept"]

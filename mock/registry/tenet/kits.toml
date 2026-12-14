@@ -52,6 +52,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["InternerKit", "InternerApi", "HasInterner", "MemoryArena", "default_interner", "providers v0", "round 4 shape"]
+related = ["tenet::the_interner_resource_is_not_replaceable_by_default_and_an_app_needing_a_test_fixture_opts_in_on_its_own_alias_type"]
 
 [[tenet]]
 id = "a_kit_is_a_declarative_bundle_of_the_units_it_ships_and_the_stores_it_owns_that_the_engine_reads_at_compile_time_into_the_builder_typestate"

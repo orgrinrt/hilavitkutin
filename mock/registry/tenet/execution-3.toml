@@ -93,6 +93,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1673-1674"]
 keywords = ["phase decomposition", "domain 18", "domain 11", "cache hierarchy", "tiling", "merged"]
+related = ["tenet::a_column_is_classified_by_temperature_and_each_class_has_its_cache_level_and_budget"]
 
 [[tenet]]
 id = "each_convergence_thread_accumulates_into_its_own_stack_local_resource_and_non_commutative_accumulation_runs_sequentially"
