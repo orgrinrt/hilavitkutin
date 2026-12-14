@@ -348,6 +348,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1532-1545"]
 keywords = ["devirtualisation", "local slice", "struct-field function pointers", "monomorphised dispatch", "static mut", "blr", "12.6x", "inline(never)"]
+related = ["tenet::all_dispatch_goes_through_monomorphised_trait_bounds_because_dyn_forces_late_binding_heap_and_unstable_vtable_layouts"]
 
 [[tenet]]
 id = "the_dispatch_approach_is_chosen_by_record_count_between_fiber_level_trunk_level_and_whole_schedule_functions"

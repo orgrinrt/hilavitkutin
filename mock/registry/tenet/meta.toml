@@ -270,6 +270,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["AdaptArena", "metrics snapshot", "scratch arena", "ScheduleEnd", "B3 hybrid", "consumer-readable"]
+related = ["tenet::adapt_metrics_are_split_hot_and_cold_with_a_scratch_arena_hot_path_and_a_resource_snapshot_at_the_end_of_the_pass"]
 
 [[tenet]]
 id = "inline_metric_slots_are_written_only_by_the_owning_fiber_s_core_and_read_by_the_adapt_unit_only_after_the_phase_barrier"
