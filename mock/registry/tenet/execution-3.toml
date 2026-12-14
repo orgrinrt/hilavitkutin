@@ -331,6 +331,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1911-1921"]
 keywords = ["pipeline shape", "wide", "deep", "mixed", "adaptive", "pipe-chase", "phased", "sequential", "serial dependency depth"]
+related = ["tenet::a_phase_is_a_wide_dag_section_between_waists_with_its_own_execution_strategy"]
 
 [[tenet]]
 id = "each_phase_is_given_its_own_adaptive_config_by_its_own_topology_and_not_by_a_global_heuristic"

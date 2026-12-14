@@ -122,6 +122,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["ruled: mock/research/202606111400_canonical-design-addendum-a1.md:47-47", "ruled: mock/research/202606111400_canonical-design-addendum-a1.md:110-120"]
 keywords = ["CtxFor", "EngineCtx", "computed Ctx", "WorkUnit spelling", "type function", "derive macro", "GAT", "A1-6"]
+related = ["tenet::a_unit_declares_only_its_reads_writes_and_hints_and_everything_else_is_derived"]
 
 [[tenet]]
 id = "the_context_of_a_unit_is_a_generic_associated_type_over_a_frame_lifetime_the_scheduler_owns"

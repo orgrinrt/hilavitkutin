@@ -432,7 +432,7 @@ origin = "stated"
 standing = "ratified"
 ratified_by = 'op, 2026-11-16, choosing every one of the four placements put to him: "all four chosen"'
 ratified_from = ["quote: mock/research/202611191345_api-placement/OP-CALL.md:11-16"]
-keywords = ["WorkUnit", "unit vocabulary", "hilavitkutin-api", "domain crates", "opt-in"]
+keywords = ["WorkUnit", "unit vocabulary", "hilavitkutin-api", "domain crates", "opt-in", "WorkUnit location", "where WorkUnit lives"]
 
 [[tenet]]
 id = "op_ruled_that_the_memory_provider_contract_stays_in_the_api_and_persistence_builds_on_str_and_api_as_a_dependency"
