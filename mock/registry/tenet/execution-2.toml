@@ -430,6 +430,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1588-1594"]
 keywords = ["inline(never)", "inline(always)", "fiber dispatch", "per-core program", "inlining discipline", "fusion", "vectorise"]
+related = ["tenet::expanded_lto_is_required_because_monomorphised_tuple_dispatch_does_not_devirtualise_without_it"]
 
 [[tenet]]
 id = "each_physical_core_runs_one_monomorphised_function_that_encodes_its_whole_pipeline"
