@@ -113,6 +113,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["RTLD_LOCAL", "RTLD_GLOBAL", "symbol collision", "platform_load", "struct ident", "trampoline names", "private symbols"]
+related = ["tenet::identical_code_folding_may_alias_two_trampolines_and_that_is_benign_but_the_macro_still_makes_their_bodies_differ_with_a_per_role_constant"]
 
 [[tenet]]
 id = "init_runs_exactly_once_after_validation_and_before_any_provider_and_failure_aborts_the_load_and_drops_the_library"
