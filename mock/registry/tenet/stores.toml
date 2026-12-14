@@ -306,7 +306,7 @@ origin = "stated"
 standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:462-463"]
-keywords = ["repr(C)", "domain newtypes", "derive(ColumnValue)", "lint", "ColumnValue trait"]
+keywords = ["repr(C)", "domain newtypes", "derive(ColumnValue)", "lint", "ColumnValue trait", "C layout", "FFI layout", "newtype layout", "derive repr"]
 
 [[tenet]]
 id = "the_column_ir_wrapper_is_consumer_side_and_hilavitkutin_sees_a_plain_column_of_a_value"

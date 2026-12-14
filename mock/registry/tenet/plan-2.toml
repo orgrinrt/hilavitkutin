@@ -351,6 +351,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2042-2048"]
 keywords = ["reorganisation triggers", "between frames", "EMA thresholds", "recompute morsel sizes", "re-select config", "bitmask comparison"]
+related = ["tenet::the_adapt_unit_signals_each_kind_of_anomaly_by_its_own_flag_type_and_no_coarse_replan_flag_exists"]
 
 [[tenet]]
 id = "plan_affecting_is_an_open_marker_trait_that_consumers_implement_on_resource_value_types"
