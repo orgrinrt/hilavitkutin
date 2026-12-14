@@ -431,7 +431,7 @@ origin = "stated"
 standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:179-180", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:183-183"]
-keywords = ["TotalOrd", "Sqrt", "Recip", "Abs", "FromConstant", "no monolithic Numeric trait", "compose bounds"]
+keywords = ["TotalOrd", "Sqrt", "Recip", "Abs", "FromConstant", "no monolithic Numeric trait", "compose bounds", "numeric trait", "Num trait", "arithmetic bounds", "arvo contracts", "capability traits"]
 
 [[tenet]]
 id = "arvo_names_semantic_aliases_for_common_numeric_roles"

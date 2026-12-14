@@ -347,6 +347,7 @@ stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["A4", "per-fiber windows", "fiber-outer", "morsel-inner", "dispatch_core", "FiberDispatch", "gate2_fiber", "run_core_phase"]
 rejects = ["through a unit-to-fiber-size lookup, which needs a `gate2_fiber` mapping alongside the existing `gate2_phase` and `gate2_trunk` scratch"]
+related = ["tenet::each_core_walks_a_phase_fiber_by_fiber_and_windows_the_records_by_that_fiber_s_morsel_size"]
 
 [[tenet]]
 id = "per_fiber_windowing_prefers_a_direct_per_fiber_entry_over_re_walking_the_full_carrier_for_each_fiber"
