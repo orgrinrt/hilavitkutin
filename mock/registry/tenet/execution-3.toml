@@ -41,6 +41,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1648-1649"]
 keywords = ["inline fences", "branch prediction", "external progress tracking", "superseded", "T2 §7"]
+related = ["tenet::a_store_fence_sits_between_the_last_non_temporal_output_writes_and_the_release_store_of_the_progress_counter"]
 
 [[tenet]]
 id = "the_dispatch_table_model_is_refined_to_monomorphised_tuple_dispatch"

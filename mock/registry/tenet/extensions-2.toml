@@ -132,6 +132,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["init_fn", "init once", "InitFailed", "host_ctx", "lifecycle contract", "drop Library on failure"]
+related = ["tenet::loading_one_extension_is_one_sequence_from_open_to_init_and_the_result_is_an_extension_wrapping_the_composed_state"]
 
 [[tenet]]
 id = "the_host_does_not_invoke_providers_and_the_consumer_dispatches_through_a_generated_trampoline_that_restores_the_typed_interface"
