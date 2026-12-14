@@ -18,6 +18,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["ExtensionHost", "load sequence", "Library::load", "resolve_static", "host_providers", "required host providers", "init_fn", "host_ctx"]
+related = ["tenet::the_extensions_crate_owns_the_descriptor_shape_pull_based_discovery_the_lifecycle_provider_dispatch_requirement_classes_and_the_failure_policy"]
 
 [[tenet]]
 id = "discovery_has_one_step_beyond_opening_the_library_and_the_descriptor_is_validated_in_a_fixed_defensive_order_of_five_steps"
@@ -520,3 +521,4 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["LinkError", "LoadFailed", "platform_code", "errno", "GetLastError", "PathEncodingUnsupported", "MAX_PATH", "no heap payload", "USize"]
+related = ["tenet::the_linking_crate_is_no_std_depends_on_libc_or_windows_sys_and_on_no_other_hilavitkutin_crate"]

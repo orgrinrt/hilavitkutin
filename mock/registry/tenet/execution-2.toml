@@ -181,6 +181,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:909-919"]
 keywords = ["microkernels", "dc zva", "ldp", "stp", "LSE atomics", "stnp", "dmb", "wfe", "tzcnt", "T5 Q12"]
+related = ["tenet::idiomatic_rust_comes_first_and_assembly_replaces_it_only_where_measurement_confirms_a_win"]
 
 [[tenet]]
 id = "the_arena_needs_no_size_threshold_because_column_pointers_are_resolved_from_its_base_at_each_morsel_boundary"
