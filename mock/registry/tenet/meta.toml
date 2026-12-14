@@ -181,6 +181,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["ruled: mock/research/202606111400_canonical-design-addendum-a1.md:47-47", "ruled: mock/research/202606111400_canonical-design-addendum-a1.md:122-131"]
 keywords = ["meta carrier", "meta WUs", "band walk", "sketch", "morsel loop", "accumulator append", "clear-on-dispatch", "#687"]
+related = ["tenet::meta_units_declare_a_distinct_schedule_marker_because_one_marker_cannot_classify_meta_and_consumer_units_without_overlap"]
 
 [[tenet]]
 id = "engine_owned_mutable_meta_state_lives_in_the_meta_block_scheduler_field_and_is_reached_by_a_compile_time_gated_accessor"

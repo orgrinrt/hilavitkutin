@@ -239,6 +239,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:674-674"]
 keywords = ["ECS-as-DI", "dependency injection", "Read", "Write", "declarations"]
+related = ["tenet::a_unit_declares_only_its_reads_writes_and_hints_and_everything_else_is_derived"]
 
 [[tenet]]
 id = "a_unit_uses_at_most_eight_unique_columns_as_a_guideline_and_not_a_constraint"

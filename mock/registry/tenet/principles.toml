@@ -145,6 +145,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:657-658"]
 keywords = ["raw pointer", "no slices", "aliasing UB", "Context", "fused units", "unsafe fn read", "unsafe fn write"]
+related = ["tenet::a_pure_per_record_map_may_be_declared_as_an_opt_in_fusion_contract_beside_execute"]
 
 [[tenet]]
 id = "idiomatic_rust_comes_first_and_assembly_replaces_it_only_where_measurement_confirms_a_win"
@@ -297,6 +298,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2222-2222"]
 keywords = ["ZST", "zero-sized types", "logic layer", "design principle", "#50"]
+related = ["tenet::schema_kinds_events_settings_domains_storage_locations_and_access_levels_are_zero_sized_markers"]
 
 [[tenet]]
 id = "there_are_no_dyn_escape_hatches_and_a_need_for_one_is_answered_by_a_redesign"
