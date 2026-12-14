@@ -360,6 +360,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["kit-author crates", "forbidden-imports", "no engine import", "BuilderResource", "bridge removed", "hilavitkutin-api markers", "install method gone"]
+related = ["tenet::the_kit_crate_is_separate_so_the_kit_shape_lives_below_the_engine_and_above_the_api_and_ctx_layer_and_recurring_kit_helpers_ship_in_it"]
 
 [[tenet]]
 id = "kits_compose_by_sequential_add_kit_calls_and_dependency_order_is_the_simplest_discipline_for_the_contains_all_proof"
@@ -397,6 +398,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["kit composition", "add_kit order", "Concat", "ContainsAll", "AccumRead", "dependency order", "build", "accumulated Stores"]
+related = ["tenet::the_typestate_ships_without_physical_dedup_of_the_accumulated_lists_and_logical_dedup_through_the_marker_membership_trait_suffices"]
 
 [[tenet]]
 id = "a_kit_cannot_install_another_kit_and_bundling_kits_is_a_super_kit_whose_projections_are_the_union_of_the_inner_ones"
