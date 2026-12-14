@@ -69,6 +69,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1349-1355"]
 keywords = ["block diagonal", "bipartite graph", "connected components", "phase validation", "arvo-sparse", "independently schedulable"]
+related = ["tenet::a_waist_is_found_by_counting_live_paths_per_topological_level_and_a_local_minimum_is_a_phase_boundary"]
 
 [[tenet]]
 id = "dulmage_mendelsohn_splits_the_pipeline_into_dead_end_units_input_only_columns_and_a_matched_core"

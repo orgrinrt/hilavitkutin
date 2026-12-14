@@ -361,6 +361,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:507-507", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:512-512"]
 keywords = ["StoreId", "u16", "dense index", "plan time", "bit position", "AccessMask"]
+related = ["tenet::a_unit_precedes_every_unit_that_reads_what_it_writes_and_the_edge_is_one_mask_overlap_test"]
 
 [[tenet]]
 id = "the_access_mask_is_a_bitmask_so_every_scheduler_operation_is_a_single_bitwise_instruction"
