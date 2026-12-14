@@ -87,6 +87,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:1044-1052"]
 keywords = ["access matrix", "RCM", "Dulmage-Mendelsohn", "Fiedler", "matrix chain DP", "fiber formation", "phase identification"]
+related = ["tenet::the_access_matrix_is_the_unifying_representation_and_every_pipeline_operation_maps_to_a_matrix_or_graph_operation"]
 
 [[tenet]]
 id = "fibers_are_formed_by_a_topological_walk_that_groups_a_unit_into_its_predecessor_fiber_when_the_check_passes"

@@ -120,6 +120,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2470-2473"]
 keywords = ["resource collection accessor", "Seq", "Map", "storage layout", "future design round", "post-pipeline reads"]
+related = ["tenet::the_value_of_a_resource_is_one_contiguous_record_blob_and_the_per_member_column_decomposition_was_refuted_by_bench"]
 
 [[tenet]]
 id = "each_arvo_sub_crate_gets_its_own_design_round_for_api_surface_const_generic_sizing_and_llvm_optimisation"
