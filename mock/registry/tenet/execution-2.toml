@@ -119,6 +119,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:902-903", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:924-925"]
 keywords = ["likely", "unlikely", "dispatch loop", "vectorisation", "1.40x slower", "branch prediction"]
+related = ["tenet::every_fiber_dispatch_function_is_checked_in_the_assembly_against_five_conditions"]
 
 [[tenet]]
 id = "unchecked_indexing_is_neutral_because_llvm_already_removes_bounds_checks_for_range_iteration"
