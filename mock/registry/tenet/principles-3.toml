@@ -198,6 +198,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: its lines mock/PRINCIPLES.md.tmpl:147-151 were written by 8e63891 of 2026-04-20, which ported the shared principles fragment of the workspace into the template, and not by the seed 680a672, and no capture of op speaks of that fragment; the founding spec names a constant name only as the way saalis registers its own units, at mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2105-2107, where it says hilavitkutin itself has no registration attribute, and it says nothing of a descriptor name pointing at it; searched mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2082-2196 and mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2198-2238, so it is not ratified by default from the written history and stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["Named::NAME", "single source of truth", "descriptor name", "const pointer", "registrable type"]
+related = ["tenet::a_concept_that_might_need_extension_is_a_registered_trait_and_enums_are_for_truly_closed_sets_only"]
 
 [[tenet]]
 id = "schema_kinds_events_settings_domains_storage_locations_and_access_levels_are_zero_sized_markers"
