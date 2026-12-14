@@ -214,7 +214,7 @@ origin = "stated"
 standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:2233-2233"]
-keywords = ["rules", "mockspace templates", "design principle", "#61"]
+keywords = ["rules", "mockspace templates", "design principle", "#61", "agent rules", "generated rules", "mock/agent", ".claude rules", "rule templates"]
 
 [[tenet]]
 id = "ai_tooling_is_used_responsibly_with_a_co_authored_by_line"

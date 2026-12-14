@@ -88,6 +88,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["hilavitkutin-extensions", "extension host", "descriptor", "lifecycle", "capability dispatch", "failure policy", "domain-agnostic", "no_std"]
+related = ["tenet::the_extension_stack_layers_strictly_downward_from_the_consumer_contract_crate_to_the_os_loader_and_the_engine_does_not_depend_on_it"]
 
 [[tenet]]
 id = "the_extensions_macros_crate_emits_the_descriptor_the_exported_symbol_and_the_capability_trampolines"
