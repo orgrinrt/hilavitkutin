@@ -182,6 +182,7 @@ standing = "ratified"
 ratified_by = 'op, by default from the written history and not by a walk, under his words of 2026-11-13 (mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md): "fill them as ratified by default from written history"'
 ratified_from = ["founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:402-404", "founding: mock/design_rounds/202604200055/202603181200_topic.hilavitkutin-design-consolidation.md:764-764"]
 keywords = ["column layout", "ByteAligned", "Natural", "BitPacked", "scheduling hints", "stride", "T5 Q10"]
+related = ["tenet::the_bit_width_of_a_column_value_informs_bit_packed_storage_and_defaults_to_its_size_in_bits"]
 
 [[tenet]]
 id = "the_fiber_s_columns_are_one_neighbourhood_with_one_base_register_and_internal_columns_stay_in_registers"
