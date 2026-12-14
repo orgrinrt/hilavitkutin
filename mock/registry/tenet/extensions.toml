@@ -281,6 +281,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["ProviderEntry", "ProviderId", "opaque vtable", "c_void", "Extension::provider", "trampoline", "host never dereferences"]
+related = ["tenet::the_extensions_crate_owns_the_descriptor_shape_pull_based_discovery_the_lifecycle_provider_dispatch_requirement_classes_and_the_failure_policy"]
 
 [[tenet]]
 id = "a_provider_identifier_is_a_compile_time_fnv_64_hash_of_an_ascii_name_and_a_collision_is_settled_by_renaming"

@@ -342,6 +342,7 @@ standing = "provisional"
 stamped_by = "maintainer"
 stamp = 'provisional, 2026-11-13: nothing read in the written history shows it to be his or to be unbacked, and it stands on a stamp under the words of op "The rest can be on provisional stamps to begin with" (`mock/research/202611130850_the-record-read-whole/OP-ANSWERS-18.md:5`), and asked of the maintainer in ticket `make_formal_or_overturn_the_394_stamped_tenets_of_hilavitkut`'
 keywords = ["predictive parking", "predicted wait", "policy and mechanism", "ParkStrategy", "PredictiveParkingMetrics"]
+related = ["tenet::predictive_parking_at_sync_points_chooses_spin_backoff_or_park_from_the_estimated_wait"]
 
 [[tenet]]
 id = "adapt_writes_happen_at_fiber_completion_or_phase_boundaries_and_never_inside_the_inner_record_loop"
