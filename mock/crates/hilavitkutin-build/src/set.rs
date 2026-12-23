@@ -36,7 +36,7 @@ pub trait Set {
 }
 
 /// What is said of a set that names one pragma twice.
-const TWICE: &str = "the set names one pragma twice"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+const TWICE: &str = "the set names one pragma twice";
 
 /// One member of a set, as the fold reads it.
 struct Row {

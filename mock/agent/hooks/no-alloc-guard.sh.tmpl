@@ -3,7 +3,7 @@
 # @timeout: 5
 # Agent hook: block alloc types in hilavitkutin* source files.
 #
-# Mirrors `mock/lints/no_alloc_enforcer.rs`. The engine never
+# Mirrors the lint `no-alloc`. The engine never
 # allocates at runtime. Plan-time structures use const-generic arvo
 # primitives; runtime buffers come from the consumer-provided
 # MemoryProvider trait.
