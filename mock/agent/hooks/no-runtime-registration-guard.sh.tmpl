@@ -4,7 +4,7 @@
 # Agent hook: block runtime plugin-registration patterns in
 # hilavitkutin* sources.
 #
-# Mirrors `mock/lints/no_runtime_registration.rs`. All composition
+# Mirrors the lint `no-runtime-registration`. All composition
 # is static: consumers register WorkUnits with the scheduler builder
 # at construction time. Runtime global registries defeat dead-code
 # elimination and break the fused-pipeline monomorphisation.
