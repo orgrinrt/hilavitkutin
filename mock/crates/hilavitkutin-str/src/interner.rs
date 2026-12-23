@@ -24,7 +24,7 @@ impl Domain for StrDomain {
 }
 
 impl InterningDomain for StrDomain {
-    type Value = str;
+    type Value = str; // lint:allow(no-bare-string) reason: the definition site of the string domain, its value is the str a handle is interned from
 }
 
 impl<A: ArenaInterner> Interner<StrDomain> for StringInterner<A> {

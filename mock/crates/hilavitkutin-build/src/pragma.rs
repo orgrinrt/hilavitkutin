@@ -20,7 +20,7 @@ pub type Mask = u64; // lint:allow(no-bare-numeric) lint:allow(arvo-types-only) 
 
 /// The words a pragma, a group or a set is said in: a name, or the
 /// sentence of what is wrong.
-pub type Words = &'static str; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+pub type Words = &'static str;
 
 /// The place of every pragma in a set's mask, one list.
 ///

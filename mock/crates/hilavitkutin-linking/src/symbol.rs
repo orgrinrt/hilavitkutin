@@ -107,12 +107,30 @@ impl<'lib, T: 'static> StaticRef<'lib, T> {
 /// zero through eight argument arities. Downstream crates cannot add
 /// new impls. This arity range covers realistic plugin-ABI shapes;
 /// a wider range is one more macro invocation.
-#[allow(private_bounds)]
-pub trait LibrarySymbol: sealed::Sealed + Copy {}
+///
+/// An `extern "C"` function pointer is one:
+///
+/// ```
+/// use hilavitkutin_linking::LibrarySymbol;
+///
+/// fn takes<T: LibrarySymbol>() {}
+/// takes::<extern "C" fn(u32) -> u32>();
+/// ```
+///
+/// A type of the caller's own is not, and cannot be made one:
+///
+/// ```compile_fail,E0277
+/// use hilavitkutin_linking::LibrarySymbol;
+///
+/// #[derive(Clone, Copy)]
+/// struct Own;
+/// impl LibrarySymbol for Own {}
+/// ```
+pub trait LibrarySymbol: sealed::SymbolSealed + Copy {}
 
 macro_rules! impl_library_symbol_for_fn {
     ($($args:ident),*) => {
-        impl<R, $($args),*> sealed::Sealed for extern "C" fn($($args),*) -> R {}
+        impl<R, $($args),*> sealed::SymbolSealed for extern "C" fn($($args),*) -> R {}
         impl<R, $($args),*> LibrarySymbol for extern "C" fn($($args),*) -> R {}
     };
 }
@@ -130,5 +148,8 @@ impl_library_symbol_for_fn!(A, B, C, D, E, F, G);
 impl_library_symbol_for_fn!(A, B, C, D, E, F, G, H);
 
 mod sealed {
-    pub(crate) trait Sealed {}
+    /// The seal of `LibrarySymbol`. Public in a module no path outside the
+    /// crate names, so the public trait may bound on it and no other crate
+    /// can implement it.
+    pub trait SymbolSealed {}
 }
