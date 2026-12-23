@@ -126,6 +126,15 @@ impl<'lib, T: 'static> StaticRef<'lib, T> {
 /// struct Own;
 /// impl LibrarySymbol for Own {}
 /// ```
+///
+/// Nor can the caller take the seal first, since no path reaches it:
+///
+/// ```compile_fail,E0603
+/// use hilavitkutin_linking::symbol::sealed::SymbolSealed;
+///
+/// struct Own;
+/// impl SymbolSealed for Own {}
+/// ```
 pub trait LibrarySymbol: sealed::SymbolSealed + Copy {}
 
 macro_rules! impl_library_symbol_for_fn {

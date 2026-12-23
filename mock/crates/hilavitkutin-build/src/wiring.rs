@@ -369,8 +369,8 @@ pub const fn plan(
 /// The line by which a `config.toml` takes the generated cargo file. The
 /// path is relative to the file that holds the line, and `optional` makes
 /// a file that is not there yet no error.
-#[rustfmt::skip] // keeps the allow on the line it governs
-pub const INCLUDE_LINE: &str = "include = [{ path = \"hilavitkutin-build.toml\", optional = true }]";
+pub const INCLUDE_LINE: &str =
+    "include = [{ path = \"hilavitkutin-build.toml\", optional = true }]";
 
 /// Write the `config.toml` a workspace gets where it has none: the line
 /// that takes the generated cargo file, and a `[build]` table with the
