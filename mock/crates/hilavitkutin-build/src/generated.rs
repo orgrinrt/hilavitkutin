@@ -19,13 +19,13 @@ use crate::target::Target;
 use crate::tools::{Source, Tool};
 
 /// The generated file's name under the workspace's `.cargo/`.
-pub const GENERATED_NAME: &str = "hilavitkutin-build.toml"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+pub const GENERATED_NAME: &str = "hilavitkutin-build.toml";
 
 /// What the file's first line says before the crate's name.
-const HEAD: &str = "# written by hilavitkutin-build for "; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+const HEAD: &str = "# written by hilavitkutin-build for ";
 
 /// What the file's first line says after the crate's name.
-const TAIL: &str = ": edits are lost"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+const TAIL: &str = ": edits are lost";
 
 /// The walk that writes every member's cargo configuration.
 struct Configured<'a, 's, W: Write> {

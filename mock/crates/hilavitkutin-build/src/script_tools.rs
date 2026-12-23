@@ -68,7 +68,7 @@ macro_rules! __script_tools {
         }
 
         /// The tools this script has said the machine lacks.
-        static REFUSED: ::std::sync::Mutex<[&'static str; $crate::TOOLS.len()]> = ::std::sync::Mutex::new([""; $crate::TOOLS.len()]); // lint:allow(no-bare-static-str) lint:allow(no-bare-numeric) lint:allow(arvo-types-only) reason: the build script's own std code, one place per row of the table; tracked: #72
+        static REFUSED: ::std::sync::Mutex<[&'static str; $crate::TOOLS.len()]> = ::std::sync::Mutex::new([""; $crate::TOOLS.len()]); // lint:allow(no-bare-numeric) lint:allow(arvo-types-only) reason: the build script's own std code, one place per row of the table; tracked: #72
 
         /// Find `tool`, or build it where it is a local build and is on
         /// the machine nowhere.

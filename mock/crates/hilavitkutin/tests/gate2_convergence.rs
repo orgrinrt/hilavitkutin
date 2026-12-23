@@ -145,7 +145,7 @@ fn run_parallel_single_trunk_phase_covers_every_record_once() {
 /// execute its unit. Today one owning core walks the whole range, so one thread
 /// is seen and this fails.
 #[test]
-#[ignore = "catalogue: head+tail convergence is designed and not built, so a single-trunk phase under run_parallel is walked by its one owning core and a second worker takes none of it; tracked #hilavitkutin_catalogue_a_single_trunk_phase_is_walked_by_one"]
+#[ignore = "catalogue: head+tail convergence is designed and not built, so a single-trunk phase under run_parallel is walked by its one owning core and a second worker takes none of it; tracked #hilavitkutin_build_head_tail_convergence_so_a_single_trunk_p"]
 fn a_single_trunk_phase_is_walked_from_head_and_tail() {
     static SEEN: Mutex<Vec<ThreadId>> = Mutex::new(Vec::new());
 

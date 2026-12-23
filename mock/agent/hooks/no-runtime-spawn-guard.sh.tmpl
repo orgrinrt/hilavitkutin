@@ -3,7 +3,7 @@
 # @timeout: 5
 # Agent hook: block runtime thread spawn in hilavitkutin* sources.
 #
-# Mirrors `mock/lints/no_runtime_spawn.rs`. The engine uses a pre-
+# Mirrors the lint `no-runtime-spawn`. The engine uses a pre-
 # allocated thread pool constructed once at pipeline build; threads
 # park between frames and are woken via hybrid spin-then-park.
 

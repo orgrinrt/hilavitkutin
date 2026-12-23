@@ -11,13 +11,13 @@ use core::fmt::Write;
 use notko::Maybe;
 
 /// The wrapper's file name under the workspace's `.cargo/`.
-pub const WRAPPER_NAME: &str = "hilavitkutin-rustc-wrapper"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+pub const WRAPPER_NAME: &str = "hilavitkutin-rustc-wrapper";
 
 /// The name cargo gives its own wrapper under `cargo clippy`.
-const CLIPPY_DRIVER: &str = "clippy-driver"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+const CLIPPY_DRIVER: &str = "clippy-driver";
 
 /// The key a cargo config file names a workspace wrapper under.
-const WRAPPER_KEY: &str = "rustc-workspace-wrapper"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+const WRAPPER_KEY: &str = "rustc-workspace-wrapper";
 
 /// Whose the workspace root is, and whether the host can run the wrapper.
 #[derive(Debug, Clone, Copy, PartialEq, Eq, Hash)]
@@ -369,8 +369,8 @@ pub const fn plan(
 /// The line by which a `config.toml` takes the generated cargo file. The
 /// path is relative to the file that holds the line, and `optional` makes
 /// a file that is not there yet no error.
-#[rustfmt::skip] // keeps the allow on the line it governs
-pub const INCLUDE_LINE: &str = "include = [{ path = \"hilavitkutin-build.toml\", optional = true }]"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+pub const INCLUDE_LINE: &str =
+    "include = [{ path = \"hilavitkutin-build.toml\", optional = true }]";
 
 /// Write the `config.toml` a workspace gets where it has none: the line
 /// that takes the generated cargo file, and a `[build]` table with the

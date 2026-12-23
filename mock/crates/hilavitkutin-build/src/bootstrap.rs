@@ -32,7 +32,7 @@ use crate::wiring::{Flags, WRAPPER_NAME, names_the_wrapper};
 
 /// The variable a crate's build script sets on its own rustc, and the
 /// wrapper appends to rustc's arguments.
-const RUSTFLAGS_VAR: &str = "HILAVITKUTIN_BUILD_RUSTFLAGS"; // lint:allow(no-bare-static-str) reason: a build-dependency only, it reaches no binary; tracked: no_bare_static_str_does_not_know_a_build_dependency_only_cra
+const RUSTFLAGS_VAR: &str = "HILAVITKUTIN_BUILD_RUSTFLAGS";
 
 /// A writer that starts every line with the name of a directive.
 struct Directive<'a, W: Write> {
